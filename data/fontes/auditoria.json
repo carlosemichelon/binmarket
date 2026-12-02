@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-02T12:26:40+00:00",
+  "gerado_em": "2026-12-02T18:11:01+00:00",
   "resumo": {
     "fontes_automaticas_monitoradas": 8,
     "fontes_com_dados_recentes": 5,
@@ -10,8 +10,8 @@
     "cotrijuc_soja": {
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
-      "data_referencia": "2026-12-01",
-      "dias_desde_referencia": 1,
+      "data_referencia": "2026-12-02",
+      "dias_desde_referencia": 0,
       "fonte": "https://www.cotrijuc.com.br/",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Preco local de balcao de soja"
