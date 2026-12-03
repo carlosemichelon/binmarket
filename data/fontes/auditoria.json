@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-03T16:33:00+00:00",
+  "gerado_em": "2026-12-03T22:04:52+00:00",
   "resumo": {
     "fontes_automaticas_monitoradas": 8,
     "fontes_com_dados_recentes": 5,
@@ -19,8 +19,8 @@
     "cepea_soja": {
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
-      "data_referencia": "2026-12-02",
-      "dias_desde_referencia": 1,
+      "data_referencia": "2026-12-03",
+      "dias_desde_referencia": 0,
       "fonte": "https://www.cepea.esalq.usp.br/br/indicador/soja.aspx",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Referencia portuaria, nao preco local"
