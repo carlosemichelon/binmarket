@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-04T11:31:08+00:00",
+  "gerado_em": "2026-12-04T22:00:02+00:00",
   "resumo": {
     "fontes_automaticas_monitoradas": 8,
     "fontes_com_dados_recentes": 5,
@@ -10,8 +10,8 @@
     "cotrijuc_soja": {
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
-      "data_referencia": "2026-12-03",
-      "dias_desde_referencia": 1,
+      "data_referencia": "2026-12-04",
+      "dias_desde_referencia": 0,
       "fonte": "https://www.cotrijuc.com.br/",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Preco local de balcao de soja"
@@ -19,8 +19,8 @@
     "cepea_soja": {
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
-      "data_referencia": "2026-12-03",
-      "dias_desde_referencia": 1,
+      "data_referencia": "2026-12-04",
+      "dias_desde_referencia": 0,
       "fonte": "https://www.cepea.esalq.usp.br/br/indicador/soja.aspx",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Referencia portuaria, nao preco local"
