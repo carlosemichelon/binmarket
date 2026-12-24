@@ -9,17 +9,17 @@
       "unidade": "USD/bushel - contrato futuro mais proximo ainda vigente",
       "url": "https://www.noticiasagricolas.com.br/cotacoes/soja",
       "valor": 12.29,
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "cepea_soja": {
-      "data_referencia": "2026-12-22",
+      "data_referencia": "2026-12-23",
       "erro": null,
-      "observacoes": 55,
+      "observacoes": 56,
       "status": "ok",
       "unidade": "R$/saca de 60 kg",
       "url": "https://www.cepea.esalq.usp.br/br/indicador/soja.aspx",
-      "valor": 163.05,
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "valor": 160.64,
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "conab_safra": {
       "data_referencia": null,
@@ -28,17 +28,17 @@
       "status": "ok",
       "unidade": "produção nacional em mil toneladas; demais séries do simulador não atualizadas",
       "url": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/series-historicas/graos/soja/sojaseriehist.xls/@@download/file",
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "cotrijuc_soja": {
       "data_referencia": "2026-12-23",
-      "erro": null,
+      "erro": "HTTPSConnectionPool(host='www.cotrijuc.com.br', port=443): Read timed out. (read timeout=35)",
       "observacoes": 42,
-      "status": "ok",
+      "status": "falha",
       "unidade": "R$/saca de 60 kg - preco local de balcao",
       "url": "https://www.cotrijuc.com.br/",
       "valor": 144.5,
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "milho_cepea": {
       "data_referencia": "2026-12-22",
@@ -49,7 +49,7 @@
       "unidade": "R$/saca de 60 kg",
       "url": "https://cultivee.com.br/cotacoes",
       "valor": 65.87,
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "premio_soja_paranagua": {
       "contrato": "2026-11",
@@ -80,20 +80,20 @@
       "unidade": "USD/bushel - prêmio portuário por vencimento",
       "url": "https://www.noticiasagricolas.com.br/cotacoes/soja/premio-soja-paranagua-pr",
       "valor": 1.6,
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     },
     "usda_psd": {
       "data_referencia": "2026",
-      "erro": "HTTPSConnectionPool(host='apps.fas.usda.gov', port=443): Max retries exceeded with url: /psdonline/downloads/psd_alldata_csv.zip (Caused by ConnectTimeoutError(<HTTPSConnection(host='apps.fas.usda.gov', port=443) at 0x7fb5719ba630>, 'Connection to apps.fas.usda.gov timed out. (connect timeout=120)')",
+      "erro": null,
       "observacoes": 170,
       "producao_br_mil_ton": 186000.0,
       "producao_eua_mil_ton": 124478.0,
-      "status": "falha",
+      "status": "ok",
       "unidade": "mil toneladas (USDA PSD)",
       "url": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip",
-      "verificado_em": "2026-12-23T16:56:19-03:00"
+      "verificado_em": "2026-12-24T00:11:09-03:00"
     }
   },
-  "verificado_em": "2026-12-23T16:56:19-03:00",
+  "verificado_em": "2026-12-24T00:11:09-03:00",
   "versao": 1
 }

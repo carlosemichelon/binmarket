@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-23T19:58:25+00:00",
+  "gerado_em": "2026-12-24T03:11:54+00:00",
   "resumo": {
     "fontes_automaticas_monitoradas": 8,
     "fontes_com_dados_recentes": 4,
@@ -9,9 +9,9 @@
   "indicadores_automaticos": {
     "cotrijuc_soja": {
       "tipo": "fonte_automatica",
-      "situacao": "atualizado",
+      "situacao": "falha",
       "data_referencia": "2026-12-23",
-      "dias_desde_referencia": 0,
+      "dias_desde_referencia": 1,
       "fonte": "https://www.cotrijuc.com.br/",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Preco local de balcao de soja"
@@ -19,7 +19,7 @@
     "cepea_soja": {
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
-      "data_referencia": "2026-12-22",
+      "data_referencia": "2026-12-23",
       "dias_desde_referencia": 1,
       "fonte": "https://www.cepea.esalq.usp.br/br/indicador/soja.aspx",
       "periodicidade_tolerancia_dias": 5,
@@ -29,7 +29,7 @@
       "tipo": "fonte_automatica",
       "situacao": "atualizado",
       "data_referencia": "2026-12-22",
-      "dias_desde_referencia": 1,
+      "dias_desde_referencia": 2,
       "fonte": "https://cultivee.com.br/cotacoes",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Indicador milho Esalq/B3"
@@ -38,14 +38,14 @@
       "tipo": "fonte_automatica",
       "situacao": "falha",
       "data_referencia": "2026-11-11",
-      "dias_desde_referencia": 42,
+      "dias_desde_referencia": 43,
       "fonte": "https://www.noticiasagricolas.com.br/cotacoes/soja",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Futuro de soja; contrato deve ser identificado"
     },
     "usda_psd": {
       "tipo": "fonte_automatica",
-      "situacao": "falha",
+      "situacao": "atualizado",
       "data_referencia": "2026",
       "dias_desde_referencia": 0,
       "fonte": "https://apps.fas.usda.gov/psdonline/downloads/psd_alldata_csv.zip",
@@ -65,7 +65,7 @@
       "tipo": "fonte_automatica",
       "situacao": "falha",
       "data_referencia": "2026-11-11",
-      "dias_desde_referencia": 42,
+      "dias_desde_referencia": 43,
       "fonte": "https://www.noticiasagricolas.com.br/cotacoes/soja/premio-soja-paranagua-pr",
       "periodicidade_tolerancia_dias": 5,
       "observacao": "Benchmark Paranagua, fonte secundaria por vencimento. Nao representa premio Rio Grande"
@@ -74,7 +74,7 @@
       "tipo": "fonte_automatica",
       "situacao": "defasado",
       "data_referencia": "2026-10-21",
-      "dias_desde_referencia": 63,
+      "dias_desde_referencia": 64,
       "fonte": "https://bovinos-indices.nesproufrgs.com/",
       "periodicidade_tolerancia_dias": 15,
       "observacao": "Cotacao semanal RS, nao historico de varejo e ovinos"
