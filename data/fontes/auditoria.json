@@ -1,5 +1,5 @@
 {
-  "gerado_em": "2026-12-25T03:01:27+00:00",
+  "gerado_em": "2026-12-25T19:50:05+00:00",
   "resumo": {
     "fontes_automaticas_monitoradas": 8,
     "fontes_com_dados_recentes": 4,
@@ -9,7 +9,7 @@
   "indicadores_automaticos": {
     "cotrijuc_soja": {
       "tipo": "fonte_automatica",
-      "situacao": "falha",
+      "situacao": "atualizado",
       "data_referencia": "2026-12-24",
       "dias_desde_referencia": 1,
       "fonte": "https://www.cotrijuc.com.br/",
@@ -54,7 +54,7 @@
     },
     "conab_safra": {
       "tipo": "fonte_automatica",
-      "situacao": "atualizado",
+      "situacao": "falha",
       "data_referencia": null,
       "dias_desde_referencia": 0,
       "fonte": "https://www.gov.br/conab/pt-br/atuacao/informacoes-agropecuarias/safras/series-historicas/graos/soja/sojaseriehist.xls/@@download/file",
